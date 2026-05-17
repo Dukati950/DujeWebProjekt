@@ -1,0 +1,132 @@
+# ---------- .NET / Visual Studio ----------
+bin/
+obj/
+out/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Build results
+*.dll
+*.exe
+*.pdb
+*.cache
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+
+# MSBuild / NuGet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+.nuget/
+packages/
+!**/packages/build/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.VC.db
+*.VC.opendb
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.opensdf
+*.sdf
+*.opendb
+ipch/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Coverage / test results
+TestResults/
+*.coverage
+*.coveragexml
+coverage/
+*.trx
+
+# EF Core
+*.mdf
+*.ldf
+*.ndf
+
+# User-specific app settings / secrets
+appsettings.*.Local.json
+appsettings.Local.json
+secrets.json
+*.pfx
+*.snk
+
+# ---------- Node / Frontend ----------
+node_modules/
+.pnp/
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+.parcel-cache/
+.turbo/
+.cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# ---------- Environment / Secrets ----------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ---------- IDE / Editors ----------
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# ---------- OS ----------
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
